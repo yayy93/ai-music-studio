@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+scipy
+soundfile
+librosa>=0.11
+pedalboard>=0.9.10
+torch
+torchaudio
+demucs>=4.0
+anthropic>=1.0
